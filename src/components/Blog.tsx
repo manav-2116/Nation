@@ -35,7 +35,7 @@ export default function Blog() {
         {/* Header Row */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
           <div>
-            <p className="text-[#c1e000] uppercase tracking-[0.45em] text-[10px] font-semibold mb-4">
+            <p className="text-[#7C3AED] uppercase tracking-[0.45em] text-[10px] font-semibold mb-4">
               Latest from Nation
             </p>
             <h2
@@ -53,7 +53,7 @@ export default function Blog() {
                 {[1, 2, 3, 4, 5].map((s) => (
                   <svg
                     key={s}
-                    className="w-3.5 h-3.5 text-[#c1e000] fill-current"
+                    className="w-3.5 h-3.5 text-[#7C3AED] fill-current"
                     viewBox="0 0 20 20"
                   >
                     <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
@@ -86,12 +86,12 @@ export default function Blog() {
               {/* Content */}
               <div className="p-7">
                 <div className="flex items-center gap-3 mb-4">
-                  <span className="inline-block text-[#c1e000] text-[9px] uppercase tracking-[0.25em] border border-[#c1e000] px-2.5 py-1 font-semibold">
+                  <span className="inline-block text-[#7C3AED] text-[9px] uppercase tracking-[0.25em] border border-[#7C3AED] px-2.5 py-1 font-semibold">
                     {post.category}
                   </span>
                   <span className="text-[10px] text-gray-300">{post.readTime}</span>
                 </div>
-                <h3 className="text-base font-semibold text-gray-900 mb-3 leading-snug group-hover:text-[#c1e000] transition-colors">
+                <h3 className="text-base font-semibold text-gray-900 mb-3 leading-snug group-hover:text-[#7C3AED] transition-colors">
                   {post.title}
                 </h3>
                 <p className="text-gray-400 text-sm leading-relaxed mb-5">{post.excerpt}</p>
@@ -99,9 +99,9 @@ export default function Blog() {
                   <span className="text-[10px] text-gray-300 uppercase tracking-wide">{post.date}</span>
                   <a
                     href="#"
-                    className="text-[10px] uppercase tracking-[0.2em] text-gray-500 hover:text-[#c1e000] transition-colors font-semibold"
+                    className="text-[10px] uppercase tracking-[0.2em] text-gray-500 hover:text-[#7C3AED] transition-colors font-semibold"
                   >
-                    Read More â†’
+                    Read More
                   </a>
                 </div>
               </div>
@@ -113,7 +113,7 @@ export default function Blog() {
         <div className="text-center mt-12">
           <a
             href="#"
-            className="inline-block border border-gray-300 text-gray-600 uppercase tracking-[0.25em] text-xs font-semibold px-10 py-4 hover:border-[#c1e000] hover:text-[#c1e000] transition-colors"
+            className="inline-block border border-gray-300 text-gray-600 uppercase tracking-[0.25em] text-xs font-semibold px-10 py-4 hover:border-[#7C3AED] hover:text-[#7C3AED] transition-colors"
           >
             View All Stories
           </a>

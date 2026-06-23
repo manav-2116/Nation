@@ -5,6 +5,7 @@ import {
   MessageSquareText,
   Menu,
 } from 'lucide-react'
+import logo from '../assets/logo.svg'
 
 const navLinks = [
   'Availability',
@@ -38,16 +39,17 @@ export default function Navbar() {
       <div className="max-w-none px-8 h-[64px] flex items-center gap-0">
 
   {/* Logo */}
-  <a
-    href="#"
-    className="shrink-0 mr-10 transition-colors duration-300"
-    style={{
-      color: scrolled ? '#000000' : '#ffffff',
-      fontFamily: "'Cormorant Garamond', serif",
-      fontWeight: 500,
-    }}
-  >
-    <span className="text-[28px] leading-none tracking-wide">NATION</span>
+  <a href="#" className="shrink-0 mr-10">
+    <img
+      src={logo}
+      alt="Nation"
+      style={{
+        height: '36px',
+        width: 'auto',
+        filter: scrolled ? 'invert(0)' : 'invert(1)',
+        transition: 'filter 0.3s',
+      }}
+    />
   </a>
 
   {/* Left Navigation */}
@@ -74,15 +76,6 @@ export default function Navbar() {
       className="flex items-center gap-1.5 text-[13px] transition-colors hover:text-white"
       style={{ color: scrolled ? '#000000' : '#ffffff' }}
     >
-      <MapPin size={14} strokeWidth={1.6} />
-      Open in Maps
-    </a>
-
-    <a
-      href="#"
-      className="flex items-center gap-1.5 text-[13px] transition-colors hover:text-white"
-      style={{ color: scrolled ? '#000000' : '#ffffff' }}
-    >
       <Phone size={14} strokeWidth={1.6} />
       Call us
     </a>
@@ -90,18 +83,24 @@ export default function Navbar() {
 
   {/* Chat */}
   <button
-    className="ml-2 w-[44px] h-[44px] rounded-full bg-[#D8F44D] flex items-center justify-center hover:scale-105 transition-transform"
+    className="ml-2 w-[44px] h-[44px] rounded-full flex items-center justify-center transition-all duration-200"
+    style={{
+      backgroundColor: scrolled ? 'transparent' : '#ffffff',
+      border: scrolled ? '1px solid #000000' : 'none',
+      color: '#000000',
+    }}
   >
-    <MessageSquareText
-      size={18}
-      strokeWidth={1.8}
-      className="text-black"
-    />
+    <MessageSquareText size={18} strokeWidth={1.8} />
   </button>
 
   {/* CTA */}
   <button
-    className="ml-3 h-[44px] px-[22px] rounded-full bg-[#D8F44D] text-black text-[13px] font-semibold hover:scale-105 transition-transform"
+    className="ml-3 h-[44px] px-[22px] rounded-full text-[13px] font-semibold transition-all duration-200"
+    style={{
+      backgroundColor: scrolled ? 'transparent' : '#ffffff',
+      border: scrolled ? '1px solid #000000' : 'none',
+      color: '#000000',
+    }}
   >
     Find a home
   </button>

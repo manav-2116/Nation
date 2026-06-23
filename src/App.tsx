@@ -1,25 +1,36 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import SearchWidget from './components/SearchWidget'
 import Apartments from './components/Apartments'
-import Amenities from './components/Amenities'
-import IncludedBanner from './components/IncludedBanner'
 import Location from './components/Location'
-import Blog from './components/Blog'
+import VideoSection from './components/VideoSection'
+import VirtualTour from './components/VirtualTour'
 import Footer from './components/Footer'
+import Amenities from './components/Amenities'
+import Reviews from './components/Reviews'
+import ElegantLiving from './components/ElegantLiving'
+import BlogCommunity from './components/BlogCommunity'
+import Lifestyle from './components/Lifestyle'
+import SplashScreen from './components/SplashScreen'
+import { useState } from 'react'
 
 function App() {
+  const [splash, setSplash] = useState(true)
+
   return (
     <div className="min-h-screen bg-white" style={{ fontFamily: "'Inter', system-ui, sans-serif" }}>
+      {splash && <SplashScreen onDone={() => setSplash(false)} />}
       <Navbar />
       <main>
         <Hero />
-        <SearchWidget />
         <Apartments />
-        <Amenities />
-        <IncludedBanner />
+        <Amenities/>
         <Location />
-        <Blog />
+        <Lifestyle />
+        <VirtualTour/>
+        <VideoSection />
+        <BlogCommunity />
+        <ElegantLiving />
+        <Reviews />
       </main>
       <Footer />
     </div>
