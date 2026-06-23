@@ -42,24 +42,18 @@ export default function Hero() {
         </p>
 
         <h1
-          className="text-[#000000] leading-[0.9] mb-10"
+          className="text-[#fff] leading-[0.9] mb-10"
           style={{
             fontFamily: "'Cormorant Garamond', Georgia, serif",
             fontSize: 'clamp(4rem, 11vw, 9rem)',
-            fontWeight: 300,
+            fontWeight: 500,
             letterSpacing: '-0.01em',
           }}
         >
           Search to Sleep in 5 minutes
         </h1>
 
-        <a
-          href="#"
-          className="inline-flex items-center gap-3 border-b-2 border-[#000000] uppercase tracking-[0.35em] text-[13px] font-bold pb-1 hover:opacity-80 transition-opacity duration-300"
-          style={{ color: '#ffffff' }}
-        >
-          Book a Tour <span className="text-base leading-none">&rarr;</span>
-        </a>
+    
       </div>
 
       {/* Floating button — cycles: message icon → circular video → expanded pill */}

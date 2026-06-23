@@ -32,7 +32,7 @@ export default function SplashScreen({ onDone }: { onDone: () => void }) {
       <img
         src={logo}
         alt="Nation"
-        style={{ width: 'clamp(160px, 25vw, 320px)', filter: 'invert(1)' }}
+        style={{ width: 'clamp(500px, 70vw, 850px)', filter: 'invert(1)' }}
       />
     </div>
   )
