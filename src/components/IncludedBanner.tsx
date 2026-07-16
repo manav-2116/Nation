@@ -12,7 +12,7 @@ export default function IncludedBanner() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left Text */}
           <div>
-            <p className="text-[#c1e000] uppercase tracking-[0.45em] text-[10px] font-semibold mb-4">
+            <p className="text-[#7C3AED] uppercase tracking-[0.45em] text-[10px] font-semibold mb-4">
               Why Choose Nation
             </p>
             <h2
@@ -35,7 +35,7 @@ export default function IncludedBanner() {
                 'Flexible lease terms available',
               ].map((item) => (
                 <li key={item} className="flex items-start gap-3">
-                  <span className="text-[#c1e000] mt-0.5 text-xs">âœ“</span>
+                  <span className="text-[#7C3AED] mt-0.5 text-xs">âœ“</span>
                   {item}
                 </li>
               ))}

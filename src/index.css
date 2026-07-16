@@ -39,3 +39,12 @@ a {
 .font-display {
   font-family: 'Cormorant Garamond', Georgia, serif;
 }
+
+@keyframes dotBounce {
+  0%, 60%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-7px); }
+}
+
+.dot-bounce {
+  animation: dotBounce 1.1s ease-in-out infinite;
+}

@@ -1,137 +1,126 @@
-﻿const footerLinks: Record<string, string[]> = {
-  Apartments: ['Studio Apartments', '1 Bedroom', '2 Bedroom', '3 Bedroom', 'View Availability'],
-  'About Us': ['About Nation', 'About Greystar', 'Careers at Greystar', 'Press & Media', 'Contact Us'],
-  Residents: ['Resident Portal', 'Maintenance Requests', 'Events Calendar', 'Community App', 'FAQs'],
-  Legal: [
-    'Privacy Policy',
-    'Terms of Use',
-    'Cookie Policy',
-    'Building Safety Act',
-    'Corporate Lets',
-  ],
-}
-
-const socialLinks = [
-  { name: 'Instagram', href: '#' },
-  { name: 'WeChat', href: '#' },
-  { name: 'Xiaohongshu', href: '#' },
-]
+﻿import { useState } from 'react'
 
 export default function Footer() {
+  const [email, setEmail] = useState('')
+
   return (
-    <footer className="bg-[#111111] text-white">
-      {/* CTA Strip */}
-      <div className="bg-[#c1e000] py-10">
-        <div className="max-w-[1320px] mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-5">
-          <div>
-            <h3
-              className="text-2xl font-light text-white mb-1"
-              style={{ fontFamily: "'Cormorant Garamond', Georgia, serif" }}
-            >
-              Ready to Call Nation Home?
-            </h3>
-            <p className="text-white/75 text-sm">
-              Book a viewing today â€” our team is here to help you find the perfect apartment.
-            </p>
-          </div>
-          <div className="flex gap-4 flex-shrink-0">
-            <a
-              href="#"
-              className="bg-white text-[#c1e000] uppercase tracking-[0.2em] text-xs font-bold px-8 py-4 hover:bg-gray-50 transition-colors whitespace-nowrap"
-            >
-              Book a Viewing
+    <footer className="bg-[#0d0d0d] text-white" style={{ borderTop: '2px solid #7C3AED' }}>
+
+      {/* Main grid */}
+      <div className="max-w-[1320px] mx-auto px-10 pt-8 pb-4">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-12 divide-x divide-white/10">
+
+          {/* Column 1 â€” Contact */}
+          <div className="flex flex-col gap-2">
+            <p className="text-[10px] uppercase tracking-[0.35em] text-white/30 mb-1 font-semibold">Contact</p>
+            <a href="mailto:info@nation.com.au" className="text-[13px] font-bold uppercase tracking-[0.15em] text-white/80 hover:text-[#7C3AED] transition-colors">
+              info@nation.com.au
             </a>
-            <a
-              href="tel:+442012345678"
-              className="border-2 border-white text-white uppercase tracking-[0.2em] text-xs font-bold px-8 py-4 hover:bg-white hover:text-[#c1e000] transition-colors whitespace-nowrap"
-            >
-              Call Us
+            <a href="tel:0290904606" className="text-[13px] font-bold uppercase tracking-[0.15em] text-white/80 hover:text-[#7C3AED] transition-colors">
+              02 9090 4606
+            </a>
+            <a href="#" className="text-[13px] font-bold uppercase tracking-[0.15em] text-white/80 hover:text-[#7C3AED] transition-colors">
+              Privacy Policy
+            </a>
+            <a href="#" className="text-[13px] font-bold uppercase tracking-[0.15em] text-white/80 hover:text-[#7C3AED] transition-colors">
+              Data Collection Statement
             </a>
           </div>
-        </div>
-      </div>
 
-      {/* Main Footer */}
-      <div className="max-w-[1320px] mx-auto px-6 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-12">
-          {/* Brand Column */}
-          <div className="lg:col-span-2">
-            <div className="flex flex-col leading-none mb-7">
-              <span
-                className="text-2xl font-semibold tracking-[0.35em] text-white uppercase"
-                style={{ fontFamily: "'Cormorant Garamond', Georgia, serif" }}
-              >
-                Nation
-              </span>
-              <span className="text-[8px] tracking-[0.55em] text-gray-500 uppercase mt-1">
-                
-              </span>
-            </div>
-            <p className="text-gray-500 text-sm leading-relaxed mb-7">
-              London's finest rental residences, thoughtfully designed for those who expect the very
-              best in urban living. Professionally managed by Greystar.
+          {/* Column 2 â€” Social */}
+          <div className="flex flex-col gap-2 pl-12">
+            <p className="text-[10px] uppercase tracking-[0.35em] text-white/30 mb-1 font-semibold">Follow Us</p>
+            <a href="#" className="text-[13px] font-bold uppercase tracking-[0.15em] text-white/80 hover:text-[#7C3AED] transition-colors">
+              Instagram
+            </a>
+            <a href="#" className="text-[13px] font-bold uppercase tracking-[0.15em] text-white/80 hover:text-[#7C3AED] transition-colors">
+              Pinterest
+            </a>
+            <a href="#" className="text-[13px] font-bold uppercase tracking-[0.15em] text-white/80 hover:text-[#7C3AED] transition-colors">
+              Spotify
+            </a>
+          </div>
+
+          {/* Column 3 â€” Credit */}
+          <div className="flex flex-col gap-2 pl-12">
+            <p className="text-[10px] uppercase tracking-[0.35em] text-white/30 mb-1 font-semibold">Credit</p>
+            <p className="text-[13px] font-bold uppercase tracking-[0.15em] text-white/80">
+              Made with Coronation
             </p>
-            <div className="space-y-2 text-sm text-gray-500">
-              <p className="font-medium text-gray-300">55-57  Lane</p>
-              <p>London, SW11 7DS</p>
-              <a
-                href="tel:+442012345678"
-                className="block hover:text-[#c1e000] transition-colors mt-3"
+          </div>
+
+          {/* Column 4 â€” Subscribe */}
+          <div className="flex flex-col gap-2 pl-12">
+            <p className="text-[10px] uppercase tracking-[0.35em] text-white/30 mb-1 font-semibold">Newsletter</p>
+            <label className="text-[13px] font-bold uppercase tracking-[0.15em] text-white/80">
+              Subscribe
+            </label>
+            <div className="flex items-center border-b border-white/30 pb-1 focus-within:border-[#7C3AED] transition-colors">
+              <input
+                type="email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                placeholder="Your email address"
+                className="flex-1 bg-transparent text-[13px] text-white placeholder-white/25 focus:outline-none"
+              />
+              <button
+                type="button"
+                className="text-white/40 hover:text-[#7C3AED] transition-colors text-sm ml-2"
+                onClick={() => setEmail('')}
               >
-                +44 (0)20 1234 5678
-              </a>
-              <a
-                href="mailto:hello@Nation-nineelms.co.uk"
-                className="block hover:text-[#c1e000] transition-colors"
-              >
-                hello@Nation-nineelms.co.uk
-              </a>
+                Read More
+              </button>
             </div>
           </div>
 
-          {/* Link Columns */}
-          {Object.entries(footerLinks).map(([category, links]) => (
-            <div key={category}>
-              <h4 className="text-white text-[10px] uppercase tracking-[0.3em] font-semibold mb-5">
-                {category}
-              </h4>
-              <ul className="space-y-3">
-                {links.map((link) => (
-                  <li key={link}>
-                    <a
-                      href="#"
-                      className="text-gray-500 text-sm hover:text-[#c1e000] transition-colors"
-                    >
-                      {link}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
         </div>
       </div>
 
-      {/* Bottom Bar */}
-      <div className="border-t border-white/5">
-        <div className="max-w-[1320px] mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-gray-600 text-xs">
-            Â© 2025 Nation . All rights reserved. Managed by Greystar Real Estate Partners, LLC.
-          </p>
-          {/* Social Links */}
-          <div className="flex items-center gap-6">
-            {socialLinks.map(({ name, href }) => (
-              <a
-                key={name}
-                href={href}
-                className="text-gray-600 hover:text-[#c1e000] transition-colors text-xs font-medium uppercase tracking-wide"
-              >
-                {name}
-              </a>
-            ))}
-          </div>
+      {/* Large watermark wordmark */}
+      <div className="overflow-hidden select-none" style={{ lineHeight: 0.8, marginTop: '-0.15em' }}>
+        <p
+          className="text-center font-light text-white/[0.04] px-4"
+          style={{
+            fontFamily: "'Cormorant Garamond', Georgia, serif",
+            fontStyle: 'italic',
+            fontSize: 'clamp(48px, 9vw, 120px)',
+            letterSpacing: '-0.02em',
+          }}
+        >
+          nation
+        </p>
+      </div>
+
+      {/* Bottom bar */}
+      <div className="border-t border-white/[0.06] max-w-[1320px] mx-auto px-10 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p className="text-[10px] text-white/25 uppercase tracking-[0.2em]">
+          © {new Date().getFullYear()} Nation. All rights reserved.
+        </p>
+
+        {/* App store buttons */}
+        <div className="flex gap-3">
+          <a href="#" className="flex items-center gap-3 border border-white/20 rounded-xl px-5 py-3 hover:border-white/40 transition-colors">
+            <svg viewBox="0 0 814 1000" width="24" height="24" fill="white">
+              <path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-57.8-155.5-127.4C46 383.8 62.4 211.4 104.2 139.8c27.1-46.3 64.6-73.8 97.4-73.8s72.3 39.5 151.5 39.5c77.4 0 122.2-39.5 166.3-39.5 31.4 0 72 23.5 98.7 73.8zm-189.7-94.3c14.1-31.6 22.4-67 22.4-102.4 0-5.1-.5-10.2-1.3-15.3-41.8 2.6-91.6 31.4-119.1 66.7-16.5 20.2-32 52.2-32 84.1 0 5.1.8 10.3 1.3 12.2 2.6.5 6.4.8 10.3.8 37.8 0 84.1-26.9 118.4-46.1z" />
+            </svg>
+            <div>
+              <p className="text-[9px] text-white/40 uppercase tracking-[0.15em] leading-none mb-1">Download on the</p>
+              <p className="text-[15px] font-semibold text-white leading-none">App Store</p>
+            </div>
+          </a>
+
+          <a href="#" className="flex items-center gap-3 border border-white/20 rounded-xl px-5 py-3 hover:border-white/40 transition-colors">
+            <svg viewBox="0 0 512 512" width="24" height="24" fill="white">
+              <path d="M48 59.49v393a4.33 4.33 0 007.37 3.07L274 256 55.37 56.42A4.33 4.33 0 0048 59.49zM345.8 174L89.22 32.64l-.16-.09c-4.42-2.4-8.62 3.58-5 7.06L302.6 236.89zM84.08 472.39c-3.64 3.48.56 9.46 5 7.06l.16-.09L345.8 338l-43.2-62.89zM449.38 224.84l-89.6-49.92-52.37 52.37 52.37 52.37 89.6-49.92a24.51 24.51 0 000-42.9z" />
+            </svg>
+            <div>
+              <p className="text-[9px] text-white/40 uppercase tracking-[0.15em] leading-none mb-1">Get it on</p>
+              <p className="text-[15px] font-semibold text-white leading-none">Google Play</p>
+            </div>
+          </a>
         </div>
       </div>
+
     </footer>
   )
 }
